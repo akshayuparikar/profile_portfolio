@@ -2,7 +2,6 @@
 
 Personal portfolio of **Akshay Uparikar**, a Java Full Stack Developer (fresher). It covers my profile, internship, course and training, education, projects, skills and contact details.
 
-**Live site:** _add your GitHub Pages or Netlify link here_
 
 ## Open to fresher roles
 

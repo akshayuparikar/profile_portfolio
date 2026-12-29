@@ -1,0 +1,143 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Akshay Uparikar Portfolio</title>
+<meta name="claude:search" content="Personal portfolio of Akshay Uparikar, a Java full stack developer. It shows a profile, education, technical skills, projects, training, certifications and contact details on one scrolling page.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: split hero with API-response card, then single column: education, skills, projects, training, contact */
+:root{--bg:#f4f7f8;--panel:#fff;--ink:#14232b;--muted:#52666f;--line:#d5e0e3;--accent:#0b6e75;--code:#10262d;--codeink:#d9eef0;--key:#7fd1c8;
+--display:'Space Grotesk',system-ui,sans-serif;--body:'IBM Plex Sans',system-ui,sans-serif;--mono:'JetBrains Mono',ui-monospace,monospace}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0d171b;--panel:#142228;--ink:#e6f0f2;--muted:#9bb0b8;--line:#27393f;--accent:#5fd0c6;--code:#08100f;--codeink:#d9eef0;--key:#7fd1c8;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0d171b;--panel:#142228;--ink:#e6f0f2;--muted:#9bb0b8;--line:#27393f;--accent:#5fd0c6;--code:#08100f;--codeink:#d9eef0;--key:#7fd1c8;color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{background:var(--bg);color:var(--ink);font:16px/1.65 var(--body);padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:920px;margin:0 auto;padding-block:20px 56px}
+a{color:var(--accent);text-underline-offset:3px}
+a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+nav{display:flex;flex-wrap:wrap;gap:6px 20px;font-size:14px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+nav a{color:var(--muted);text-decoration:none}nav a:hover{color:var(--accent)}
+h1,h2,h3{font-family:var(--display);line-height:1.15;margin:0;text-wrap:balance}
+h1{font-size:clamp(2.4rem,7vw,3.8rem);letter-spacing:-.02em}
+h2{font-size:1.6rem;margin-bottom:20px}
+h3{font-size:1.1rem}
+header{display:grid;grid-template-columns:1.2fr 1fr;gap:32px;align-items:center;padding-block:48px}
+header>*,.row>*,.grid>*{min-width:0}
+.role{font:500 1.05rem var(--mono);color:var(--accent);margin:10px 0 16px}
+pre{margin:0;background:var(--code);color:var(--codeink);border-radius:10px;padding:18px;font:13px/1.7 var(--mono);white-space:pre-wrap;overflow-wrap:anywhere}
+pre b{color:var(--key);font-weight:500}
+.links{display:flex;flex-wrap:wrap;gap:10px 18px;margin-top:18px;font-weight:500}
+section{padding-block:36px;border-top:1px solid var(--line);scroll-margin-top:12px}
+.row{display:grid;grid-template-columns:170px 1fr auto;gap:4px 20px;padding-block:14px}
+.row+.row{border-top:1px dashed var(--line)}
+.when,.meta{font:13px var(--mono);color:var(--muted)}
+.score{font:500 1.1rem var(--mono);color:var(--accent);font-variant-numeric:tabular-nums}
+.row p{margin:2px 0 0;color:var(--muted)}
+.skills{display:grid;grid-template-columns:180px 1fr;gap:14px 20px;margin:0}
+dt{font-weight:600}
+dd{margin:0;display:flex;flex-wrap:wrap;gap:8px}
+dd span{font:13px var(--mono);background:var(--panel);border:1px solid var(--line);border-radius:5px;padding:2px 9px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+article{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:22px}
+article ul{padding-left:18px;margin:12px 0}
+article li{margin-bottom:6px}
+.list{list-style:none;padding:0;margin:14px 0 0}
+.list li{padding-block:8px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 16px}
+.contact{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;margin:6px 0;overflow-wrap:anywhere}
+button{font:13px var(--body);background:var(--panel);color:var(--ink);border:1px solid var(--line);border-radius:5px;padding:3px 12px;cursor:pointer}
+@media (max-width:700px){header,.grid,.row,.skills{grid-template-columns:1fr}header{padding-block:32px}.skills{gap:6px}.skills dd{margin-bottom:12px}}
+</style>
+<div class="wrap">
+<nav aria-label="Sections"><a href="#education">Education</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#training">Training and certifications</a><a href="#contact">Contact</a></nav>
+<header>
+<div>
+<h1>Akshay Uparikar</h1>
+<div class="role">Java Full Stack Developer</div>
+<p>I build web applications from the database to the browser, with a focus on backend engineering and REST APIs using Spring Boot, and front ends in React. I have a strong base in data structures, algorithms, OOP, DBMS and Agile/SDLC practice.</p>
+<div class="links"><a href="https://github.com/akshayuparikar">GitHub</a><a href="https://www.linkedin.com/in/akshay-uparikar/">LinkedIn</a><a href="https://leetcode.com/u/akshayuparikar/">LeetCode</a></div>
+</div>
+<pre aria-label="Profile summary shown as an API response"><b>GET</b> /api/developers/akshay
+200 OK
+{
+  <b>"location"</b>: "Dhamangaon Railway, India",
+  <b>"degree"</b>: "B.E. Computer Science, 2024",
+  <b>"backend"</b>: ["Spring Boot", "Hibernate"],
+  <b>"frontend"</b>: ["React.js"],
+  <b>"databases"</b>: ["MySQL", "PostgreSQL", "MongoDB"]
+}</pre>
+</header>
+
+<section id="education">
+<h2>Education</h2>
+<div class="row"><div class="when">Nov 2020 – Jun 2024</div><div><h3>B.E. in Computer Science and Engineering</h3><p>Prof. Ram Meghe Institute of Technology and Research, Badnera<br>Sant Gadge Baba Amravati University</p></div><div class="score">85.31%</div></div>
+<div class="row"><div class="when">Jun 2019 – Jul 2020</div><div><h3>Higher Secondary Certificate (12th)</h3><p>Shri. R.L.T College of Science, Akola<br>Maharashtra State Board</p></div><div class="score">78.62%</div></div>
+<div class="row"><div class="when">Jun 2017 – Jun 2018</div><div><h3>Secondary School Certificate (10th)</h3><p>S.F.L. High School, Dhamangaon Railway<br>Maharashtra State Board</p></div><div class="score">89.40%</div></div>
+</section>
+
+<section id="skills">
+<h2>Skills</h2>
+<dl class="skills">
+<dt>Languages</dt><dd><span>Java</span><span>JavaScript</span><span>C++</span></dd>
+<dt>Frameworks and libraries</dt><dd><span>Spring Boot</span><span>Spring MVC</span><span>Spring Security</span><span>Hibernate</span><span>JPA</span><span>React.js</span><span>Node.js</span><span>Express.js</span></dd>
+<dt>Web</dt><dd><span>RESTful APIs</span><span>HTML5</span><span>CSS3</span><span>Backend development</span></dd>
+<dt>Databases</dt><dd><span>MySQL</span><span>PostgreSQL</span><span>MongoDB</span></dd>
+<dt>DevOps and cloud</dt><dd><span>AWS (basics)</span><span>Jenkins</span><span>Docker</span><span>CI/CD fundamentals</span></dd>
+<dt>Tools</dt><dd><span>Git</span><span>GitHub</span><span>Maven</span><span>Postman</span><span>VS Code</span><span>Eclipse</span><span>MySQL Workbench</span></dd>
+</dl>
+</section>
+
+<section id="projects">
+<h2>Projects</h2>
+<div class="grid">
+<article>
+<h3>PlaceHub: College Placement Portal</h3>
+<div class="meta">Internship project · Mar – May 2026</div>
+<ul>
+<li>Full-stack placement management system in Java, Spring Boot, Hibernate/JPA, Thymeleaf and MySQL, using a layered MVC architecture.</li>
+<li>REST APIs and CRUD for students, companies, placement drives, applications and records.</li>
+<li>Role-based access for Admin, Student and Company modules with Spring Security.</li>
+<li>APIs tested and debugged with Postman.</li>
+</ul>
+<a href="https://github.com/akshayuparikar/placehub_placement_portal_springboot">View PlaceHub code</a>
+</article>
+<article>
+<h3>Car Parking Management System</h3>
+<div class="meta">PG Diploma project · Nov 2025 – Feb 2026</div>
+<ul>
+<li>Full-stack MERN application (MongoDB, Express.js, React.js, Node.js) that automates parking space and vehicle management.</li>
+<li>REST APIs and CRUD for slots, vehicles, users, bookings and parking workflows.</li>
+<li>Authentication and role-based dashboards for administrators, staff and users.</li>
+</ul>
+<a href="https://github.com/akshayuparikar/Car_Parking_Management_System">View parking system code</a>
+</article>
+</div>
+</section>
+
+<section id="training">
+<h2>Training and certifications</h2>
+<div class="row"><div class="when">Aug 2025 – Feb 2026</div><div><h3>PG Diploma in Advanced Computing (PG-DAC)</h3><p>Centre for Development of Advanced Computing (C-DAC), Bengaluru</p></div></div>
+<ul class="list">
+<li><span>Learn Java Programming: Beginner to Master, Udemy</span><a href="https://www.udemy.com/certificate/UC-4bddaedd-c4ff-4960-932f-431b205f73e1/">View certificate</a></li>
+<li><span>SQL Certification, HackerRank</span><a href="https://www.hackerrank.com/certificates/1381e2584200">View certificate</a></li>
+<li><span>Software Engineering Job Simulation, Forage</span><a href="https://www.theforage.com/completioncertificates/Sj7temL583QAYpHXD/E6McHJDKsQYh79moz_Sj7temL583QAYpHXD_npfWok87K7KZCAsh3_1776253051554_completion_certificate.pdf">View certificate</a></li>
+</ul>
+</section>
+
+<section id="contact">
+<h2>Contact</h2>
+<div class="contact"><span>akshayuparikar2002@gmail.com</span><button type="button" data-copy="akshayuparikar2002@gmail.com">Copy email</button></div>
+<div class="contact"><span>+91 72495 14953</span><button type="button" data-copy="+917249514953">Copy number</button></div>
+</section>
+</div>
+<script>
+document.querySelectorAll('[data-copy]').forEach(function(b){
+  var label=b.textContent;
+  b.addEventListener('click',function(){
+    function fail(){getSelection().selectAllChildren(b.previousElementSibling);b.textContent='Selected, copy manually'}
+    try{navigator.clipboard.writeText(b.dataset.copy).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent=label},1500)},fail)}catch(e){fail()}
+  });
+});
+</script>
+
+</body></html>
